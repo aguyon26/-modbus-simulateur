@@ -1,5 +1,9 @@
 # Simulateur Modbus TCP — Capture & Rejeu
 
+> 📘 **Guide d'utilisation pas à pas** : voir [GUIDE.md](GUIDE.md)
+> (premier test en 3 minutes, capture via proxy/SPAN/TAP/pcap, rejeu,
+> dépannage).
+
 Outil complet en **Python pur (aucune dépendance)** pour :
 
 1. **Capturer** les échanges entre un maître et des esclaves Modbus TCP via un proxy transparent
