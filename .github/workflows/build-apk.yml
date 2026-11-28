@@ -26,7 +26,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y autoconf automake libtool pkg-config \
             zlib1g-dev cmake libffi-dev libssl-dev build-essential ccache \
-            libltdl-dev libgstreamer1.0-dev libgstreamer1.0-plugins-base \
+            libltdl-dev libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev \
             libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev \
             adb unzip
 
