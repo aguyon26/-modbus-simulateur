@@ -33,7 +33,7 @@ jobs:
       - name: Installer Buildozer
         run: |
           pip install --upgrade pip wheel
-          pip install cython==0.29.36 buildozer
+          pip install cython==0.29.36 buildozer==1.5.0
 
       - name: Construire l'APK (debug)
         run: |
